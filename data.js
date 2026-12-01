@@ -1,6 +1,19 @@
 // The Tesla Pod — baked content snapshot (auto-generated from live site + YouTube channel, Jul 15 2026)
 const EPISODES = [
   {
+    "id": "kpnnJ33l6Ao",
+    "slug": "michael-lingelbach-hedra",
+    "num": 14,
+    "title": "Every Startup Deserves a Frontier Lab",
+    "fullTitle": "Every Startup Deserves a Frontier Lab | Hedra CEO Michael Lingelbach",
+    "guest": "Michael Lingelbach",
+    "guestRole": "Founder & CEO @ Hedra",
+    "duration": "50:29",
+    "releaseDate": "Nov 29, 2026",
+    "thumb": "assets/thumbs/kpnnJ33l6Ao.jpg",
+    "description": "How do you give every startup the post-training power of a frontier lab? Hedra founder and CEO Michael Lingelbach on Model Factory, recursive self-improvement, world models that get gravity wrong, and why the internet doesn't know what good looks like for your factory."
+  },
+  {
     "id": "KXQJtHMHoh4",
     "slug": "diana-khramina-praxis",
     "num": 13,
@@ -179,6 +192,13 @@ const PEOPLE = [
     "photo": "assets/people/irosha-de-silva.png",
     "episodeId": null,
     "isHost": true
+  },
+  {
+    "name": "Michael Lingelbach",
+    "role": "Founder & CEO",
+    "company": "Hedra",
+    "photo": "assets/people/michael-lingelbach.jpg",
+    "episodeId": "kpnnJ33l6Ao"
   },
   {
     "name": "Diana Khramina",

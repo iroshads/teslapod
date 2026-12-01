@@ -1260,6 +1260,7 @@
   // guests' companies (not the host's Marketrix) → a one-line "about" + a link.
   // episode id → insights article slug (see tools/build-insights.mjs)
   var INSIGHT_SLUGS = {
+    "kpnnJ33l6Ao": "post-training-physical-ai-models-hedra",
     "KXQJtHMHoh4": "ai-law-firm-operations-praxis",
     "qZEn0M27lIs": "stock-warrants-suppliers-partners-wrnt",
     "9Ejk8wq14ww": "making-tech-media-entertaining-silicon-mania",
@@ -1276,6 +1277,7 @@
   };
 
   var COMPANIES = {
+    "Hedra": { about: "A research and infrastructure company for inference and model training. Its Model Factory post-trains, deploys and keeps improving models companies own, for robotics, manufacturing, biology and defense.", url: "https://www.hedra.com" },
     "Praxis": { about: "AI agents that run a law firm's operations, from first inquiry to paid invoice: intake, conflict checks, onboarding and billing, with a lawyer approving every step.", url: "https://runpraxis.ai" },
     "Wrnt": { about: "The operating system for stock warrants: set up, issue and manage warrants so the partners and suppliers who help a company grow can share in its upside.", url: "https://www.wrnt.co" },
     "Silicon Mania": { about: "A tech media company betting that tech is the most exciting story on earth — recap shows, a print magazine, live events and original games. Backed by Offline Ventures and Founders Inc.", url: "https://siliconmania.tv" },

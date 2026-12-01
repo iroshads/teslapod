@@ -6,8 +6,16 @@
     <atom:link href="https://www.theteslapod.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>The Tesla podcast recorded inside a self-driving Tesla. Host Irosha de Silva rides through San Francisco with startup founders.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 31 Oct 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
     <image><url>https://www.theteslapod.com/assets/brand/icon-192.png</url><title>The Tesla Pod</title><link>https://www.theteslapod.com/</link></image>
+    <item>
+      <title>EP 14: Every Startup Deserves a Frontier Lab — Michael Lingelbach</title>
+      <link>https://www.theteslapod.com/episodes/michael-lingelbach-hedra</link>
+      <guid isPermaLink="true">https://www.theteslapod.com/episodes/michael-lingelbach-hedra</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>How do you give every startup the post-training power of a frontier lab? On episode 14 of The Tesla Pod, host Irosha de Silva rides through San Francisco on Full Self-Driving with Michael Lingelbach, founder and CEO of Hedra, a research and infrastructure company focused on inference and model training. Hedra just launched Model Factory: forward deployed researchers and AI agents work with teams to post-train, deploy and keep improving models they own, for robotics, manufacturing, biology and defense. Michael calls it semi-autonomous research as a service. Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures, has raised $44M including a $32M Series A led by a16z, and says revenue grew 15x over the past 12 months. Michael also shares something he says he has never talked about publicly: Hedra started as a simulation company, building a 3D generative simulator, and trained its first video model to make that possible. He came into AI through computational neuroscience, inspired by Demis Hassabis, and did his PhD in Fei-Fei Li and Jiajun Wu&apos;s lab at Stanford on simulation for robotics, with time at NVIDIA. Insights: https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra Watch: https://www.youtube.com/watch?v=kpnnJ33l6Ao</description>
+      <media:thumbnail url="https://www.theteslapod.com/assets/thumbs/kpnnJ33l6Ao.jpg" />
+    </item>
     <item>
       <title>EP 13: Why Wait for Your Lawyer When You Have Claude? — Diana Khramina</title>
       <link>https://www.theteslapod.com/episodes/diana-khramina-praxis</link>

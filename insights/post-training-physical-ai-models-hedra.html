@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FM2TFSZ32V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-FM2TFSZ32V');
+  </script>
+  <title>Post-Training Physical AI Models, Explained | The Tesla Pod</title>
+  <meta name="description" content="Hedra CEO Michael Lingelbach on Model Factory: post-training models you own for robotics, manufacturing and biology, with researchers and agents doing the work." />
+  <meta name="keywords" content="post-training, physical AI, world models, Hedra, Model Factory, Michael Lingelbach, recursive self-improvement, AI research agents, mechanistic interpretability, robotics foundation models, evals, forward deployed researchers" />
+  <link rel="canonical" href="https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra" />
+
+  <meta name="author" content="Irosha de Silva" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#fbfaf8" />
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("tp-theme"); } catch (e) {}
+      if (t === "dark" || t === "light") d.setAttribute("data-theme", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute("content", d.getAttribute("data-theme") === "dark" ? "#101012" : "#fbfaf8");
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="alternate" type="application/rss+xml" title="The Tesla Pod — new episodes" href="/feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="The Tesla Pod" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra" />
+  <meta property="og:title" content="Every Startup Deserves a Frontier Lab — The Tesla Pod Insights" />
+  <meta property="og:description" content="The internet doesn't know what a good part looks like on your factory line. Only your data does." />
+  <meta property="og:image" content="https://www.theteslapod.com/assets/thumbs/kpnnJ33l6Ao.jpg" />
+  <meta property="og:image:alt" content="Episode 14 of The Tesla Pod — Every Startup Deserves a Frontier Lab" />
+  <meta property="article:published_time" content="2026-11-29" />
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="Every Startup Deserves a Frontier Lab — The Tesla Pod Insights" />
+  <meta property="twitter:description" content="The internet doesn't know what a good part looks like on your factory line. Only your data does." />
+  <meta property="twitter:image" content="https://www.theteslapod.com/assets/thumbs/kpnnJ33l6Ao.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Every Startup Deserves a Frontier Lab","description":"Hedra CEO Michael Lingelbach on Model Factory: post-training models you own for robotics, manufacturing and biology, with researchers and agents doing the work.","image":"https://www.theteslapod.com/assets/thumbs/kpnnJ33l6Ao.jpg","datePublished":"2026-11-29","dateModified":"2026-12-01","author":{"@type":"Person","name":"Irosha de Silva","jobTitle":"Host, The Tesla Pod","url":"https://www.irosha.com","sameAs":["https://www.irosha.com","https://www.linkedin.com/in/iroshads/","https://x.com/iroshads"]},"publisher":{"@type":"Organization","name":"The Tesla Pod","url":"https://www.theteslapod.com/"},"mainEntityOfPage":"https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra","keywords":"post-training, physical AI, world models, Hedra, Model Factory, Michael Lingelbach, recursive self-improvement, AI research agents, mechanistic interpretability, robotics foundation models, evals, forward deployed researchers","about":{"@type":"PodcastEpisode","episodeNumber":14,"name":"Every Startup Deserves a Frontier Lab","url":"https://www.theteslapod.com/episodes/michael-lingelbach-hedra","sameAs":"https://www.youtube.com/watch?v=kpnnJ33l6Ao","partOfSeries":{"@type":"PodcastSeries","name":"The Tesla Pod","url":"https://www.theteslapod.com/"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Tesla Pod","item":"https://www.theteslapod.com/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.theteslapod.com/insights"},{"@type":"ListItem","position":3,"name":"Every Startup Deserves a Frontier Lab","item":"https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Hedra Model Factory?","acceptedAnswer":{"@type":"Answer","text":"Model Factory is Hedra's service for post-training, deploying and continually improving models that companies own. Forward deployed researchers work alongside AI agents that run data processing, experiments and evals, aiming the model at criteria agreed with the customer."}},{"@type":"Question","name":"What does recursive self-improvement mean at Hedra?","acceptedAnswer":{"@type":"Answer","text":"On the episode, Michael Lingelbach describes it as agents automating every stage of model development, including data orchestration, monitoring training runs and optimising kernels, while human researchers set goals and supply new ideas."}},{"@type":"Question","name":"Why do world models need to understand physics?","acceptedAnswer":{"@type":"Answer","text":"World models are increasingly used as simulators and as sources of training data for robots. If they learn wrong physics from internet video, such as CGI or wire work, downstream systems learn it too. Hedra uses interpretability to find and correct those defects."}},{"@type":"Question","name":"Who invests in Hedra?","acceptedAnswer":{"@type":"Answer","text":"Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures. It has raised $44M, including a $32M Series A led by a16z."}}]}</script>
+</head>
+<body>
+  <div class="in-progress" id="inProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="/" aria-label="The Tesla Pod — home">
+      <span class="nav-word"><em>The</em> Tesla Pod</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/episodes">Episodes</a>
+      <a href="/insights">Insights</a>
+      <a href="/#passengers">Passengers</a>
+      <a href="/#apply" class="nav-cta">Be a Guest</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-soc nav-yt" href="https://www.youtube.com/@TeslaPod" target="_blank" rel="noopener" aria-label="The Tesla Pod on YouTube">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
+      </a>
+      <a class="nav-soc nav-li" href="https://www.linkedin.com/company/teslapod" target="_blank" rel="noopener" aria-label="The Tesla Pod on LinkedIn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+      <a class="nav-soc nav-x" href="https://x.com/theteslapod" target="_blank" rel="noopener" aria-label="The Tesla Pod on X">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.66l7.73-8.84L1.24 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light / dark theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/episodes">Episodes</a>
+    <a href="/insights">Insights</a>
+    <a href="/#passengers">Passengers</a>
+    <a href="/#apply">Be a Guest</a>
+    <a href="https://www.youtube.com/@TeslaPod" target="_blank" rel="noopener">YouTube ↗</a>
+    <a href="https://www.linkedin.com/company/teslapod" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://x.com/theteslapod" target="_blank" rel="noopener">X ↗</a>
+  </div>
+  <main class="in-main">
+    <nav class="in-crumbs" aria-label="Breadcrumb"><a href="/">The Tesla Pod</a><span>/</span><a href="/insights">Insights</a><span>/</span><span>EP 14</span></nav>
+    <div class="in-hero">
+      <h1>Every Startup Deserves a <em>Frontier Lab</em></h1>
+      <p class="in-sub">Michael Lingelbach did his PhD in Fei-Fei Li and Jiajun Wu's lab at Stanford on simulation for robotics, with time at NVIDIA, then founded Hedra. Its new Model Factory pairs forward deployed researchers with AI agents to post-train, deploy and keep improving models that companies own. This ride is about why general models stall on real-world tasks, what recursive self-improvement looks like in practice, and why he wouldn't keep a humanoid robot at home.</p>
+      <div class="in-meta">
+        <span>EPISODE <b>14</b></span>
+        <span>WITH <b>Michael Lingelbach</b></span>
+        <span><b>Hedra</b></span>
+        <span>NOV 29, 2026</span>
+        <span>50:29</span>
+        <span class="in-read">5 MIN READ</span>
+      </div>
+    </div>
+    <div class="in-layout">
+    <article class="in-article">
+      <h2 id="big-idea">The big idea</h2>
+      <p>Language models already know most of what's written on the internet, which is why they're good at essays and code out of the box. Physical tasks are different. Even internet video, full of physics, says nothing about your factory, your gripper or your definition of a good part. Michael's argument is that the specific intelligence lives in a company's own data and in the evals only that company can write, and the work is turning that into a model that performs as reliably on its task as frontier models do on coding.</p>
+      <p>That used to take a frontier lab's budget and headcount. Hedra's bet is that agents now make it a service: models can run most of the model-development loop, from data processing and distillation experiments to evals and kernel tuning, while a researcher sets the direction and watches the runs. Hedra calls Model Factory semi-autonomous research as a service, and customers pay for results that pass their evals, not for experiments.</p>
+      <h2 id="why-now">Why this matters now</h2>
+      <p>General-purpose models trained on computer-use and 3D data are starting to generalise to physical tasks such as bimanual manipulation and drone planning, so startups no longer need hundreds of millions of dollars to train a specialised model from scratch. At the same time, agents can now run most stages of model development. Together that turns frontier-style post-training into something a startup can buy.</p>
+      <h2 id="numbers">By the numbers</h2>
+      <div class="in-numbers">
+        <div class="in-num"><b>$44M</b><span>raised, including a $32M Series A led by a16z</span></div>
+        <div class="in-num"><b>15x</b><span>revenue growth over 12 months (company figure)</span></div>
+        <div class="in-num"><b>~6x</b><span>faster image edits on AMD GPUs, found in under a week (Hedra's case study)</span></div>
+      </div>
+      <h2 id="takeaways">Key takeaways</h2>
+      <ul class="in-takeaways">
+        <li><b>Your data and evals are the edge.</b> General models now handle a wide range of physical tasks passably; what closes the gap is post-training on your own data, judged by your own definition of good.</li>
+        <li><b>Researchers steer, agents grind.</b> Humans are still better at synthesising new ideas. Agents run experiments 24/7 in parallel, so one researcher can oversee many projects.</li>
+        <li><b>CI/CD for models is coming.</b> Michael expects a loop where deployed models feed data back into training, and new versions ship only when they pass a large enough set of tests.</li>
+        <li><b>Look inside, then fix surgically.</b> Interpretability tools let Hedra find defects such as duplicated objects or wrong gravity in world models and correct them with targeted post-training instead of more data.</li>
+        <li><b>General models are eating specialised ones.</b> His hot take: open general-purpose models keep improving, which raises the floor for startups to post-train them for specific jobs.</li>
+      </ul>
+      <h2 id="conversation">Inside the conversation</h2>
+      <h3>Inside an engagement</h3>
+      <p>A customer gets a couple of forward deployed researchers and engineers plus agents that orchestrate the pipeline: pulling licensed data for distillation runs, testing method variations in parallel and building evals, often models judging other models. Hedra reports making an image edit about six times faster on AMD GPUs in under a week this way.</p>
+      <h3>How Hedra started, told for the first time</h3>
+      <p>Michael shares that Hedra began as a simulation company building a 3D generative simulator, and trained its first video model as a prior for that. The video work became a product, and the experience of making models efficient became the company.</p>
+      <h3>World models, simulation and cooking</h3>
+      <p>Why world models are, in effect, adapted video models trained on all the world's footage; why they are expensive to run as a robot's policy; and why cooking is much harder than laundry for robots, while being easy for a world model that has seen thousands of cooking videos.</p>
+      <h2 id="autonomy-lens">Through the autonomy lens</h2>
+      <p>Michael's view from the passenger seat: Tesla's best bet was collecting visual data from every car and getting drivers to pay for the development. That's his thesis in miniature. Autonomy got good because one company owned an enormous stream of task-specific data and kept feeding it back into the model. Model Factory tries to give any company that loop for its own task: deploy a model, collect what it sees, retrain, and ship only what passes the company's own tests.</p>
+      <h2 id="counterargument">The counterargument</h2>
+      <div class="in-counter">“If general-purpose models keep getting better, there's no reason to post-train your own. Just wait for the next frontier release.”</div>
+      <p>Michael agrees general models are eating specialised ones, but argues that raises the floor rather than ending the work. The internet still doesn't contain your factory's definition of a defect, your gripper or your latency limits, and many customers can't send their data to a frontier lab at all. The winning move, in his view, is to start from the best open base model and post-train it on what only you have, so you own the result and can run it where you need it.</p>
+      <h2 id="about">About Hedra</h2>
+      <p>Hedra is a research and infrastructure company focused on inference and model training. Its Model Factory pairs forward deployed researchers with AI agents to post-train, deploy and keep improving models that teams own, for robotics, manufacturing, biology and defense. It also offers GPU sandboxes and runs Hedra Play, its creative app built on its own video models. Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures and has raised $44M, including a $32M Series A led by a16z. Michael Lingelbach is founder and CEO.</p>
+      <h2 id="faq">Questions this episode answers</h2>
+      <h3>What is Hedra Model Factory?</h3>
+      <p>Model Factory is Hedra's service for post-training, deploying and continually improving models that companies own. Forward deployed researchers work alongside AI agents that run data processing, experiments and evals, aiming the model at criteria agreed with the customer.</p>
+      <h3>What does recursive self-improvement mean at Hedra?</h3>
+      <p>On the episode, Michael Lingelbach describes it as agents automating every stage of model development, including data orchestration, monitoring training runs and optimising kernels, while human researchers set goals and supply new ideas.</p>
+      <h3>Why do world models need to understand physics?</h3>
+      <p>World models are increasingly used as simulators and as sources of training data for robots. If they learn wrong physics from internet video, such as CGI or wire work, downstream systems learn it too. Hedra uses interpretability to find and correct those defects.</p>
+      <h3>Who invests in Hedra?</h3>
+      <p>Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures. It has raised $44M, including a $32M Series A led by a16z.</p>
+      <div class="in-watch">
+        <span>Watch the full ride — Episode 14 of The Tesla Pod, the Tesla podcast recorded in a self-driving Tesla.</span>
+        <a class="btn btn-primary" href="https://www.youtube.com/watch?v=kpnnJ33l6Ao" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+        <a class="btn btn-ghost" href="/episodes/michael-lingelbach-hedra">Episode page &amp; show notes</a>
+      </div>
+      <div class="in-share" aria-label="Share this article">
+        <span class="in-share-label">Share</span>
+        <a class="sh-x" href="https://x.com/intent/post?text=Every%20Startup%20Deserves%20a%20Frontier%20Lab%20%E2%80%94%20via%20%40theteslapod&url=https%3A%2F%2Fwww.theteslapod.com%2Finsights%2Fpost-training-physical-ai-models-hedra" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.66l7.73-8.84L1.24 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg>Post on X
+        </a>
+        <a class="sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.theteslapod.com%2Finsights%2Fpost-training-physical-ai-models-hedra" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Share on LinkedIn
+        </a>
+        <button type="button" class="sh-copy" data-url="https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span>Copy link</span>
+        </button>
+      </div>
+      <nav class="in-prevnext" aria-label="More insights">
+        <a href="/insights/ai-law-firm-operations-praxis">← EP 13 · Law Firms Don't Lose Clients on Legal Work</a>
+        <span></span>
+      </nav>
+    </article>
+    <aside class="in-toc" aria-label="On this page">
+      <span class="in-toc-label">On this page</span>
+      <a href="#big-idea">The big idea</a>
+      <a href="#why-now">Why this matters now</a>
+      <a href="#numbers">By the numbers</a>
+      <a href="#takeaways">Key takeaways</a>
+      <a href="#conversation">Inside the conversation</a>
+      <a href="#autonomy-lens">Through the autonomy lens</a>
+      <a href="#counterargument">The counterargument</a>
+      <a href="#about">About Hedra</a>
+      <a href="#faq">Q&amp;A</a>
+      <a href="/episodes/michael-lingelbach-hedra">Episode page &amp; show notes</a>
+      <a class="in-toc-watch" href="https://www.youtube.com/watch?v=kpnnJ33l6Ao" target="_blank" rel="noopener">▶ Watch the episode</a>
+    </aside>
+    </div>
+    <section class="in-related">
+      <h2>More insights from the pod</h2>
+      <div class="insights-grid">
+        <a class="in-card in-card-sm" href="/insights/stock-warrants-suppliers-partners-wrnt">
+        <div class="in-card-media">
+          <img loading="lazy" src="/assets/thumbs/qZEn0M27lIs.jpg" srcset="/assets/thumbs/qZEn0M27lIs-320.webp 320w, /assets/thumbs/qZEn0M27lIs-640.webp 640w, /assets/thumbs/qZEn0M27lIs-960.webp 960w, /assets/thumbs/qZEn0M27lIs-1280.webp 1280w" sizes="(max-width: 640px) 220vw, (max-width: 1020px) 110vw, 800px" alt="Why Your Supplier Should Own a Piece of Your Company — The Tesla Pod episode 12" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://img.youtube.com/vi/qZEn0M27lIs/hqdefault.jpg'" />
+        </div>
+        <span class="in-card-ep" aria-hidden="true">12</span>
+        <div class="in-card-body">
+          <span class="in-card-kicker">Wrnt</span>
+          <h3>Why Your Supplier Should Own a Piece of Your Company</h3>
+          <span class="in-card-go">Read the insights <i aria-hidden="true">→</i></span>
+        </div>
+      </a>
+        <a class="in-card in-card-sm" href="/insights/raising-yc-at-18-manicule">
+        <div class="in-card-media">
+          <img loading="lazy" src="/assets/thumbs/EMmH7ECJ-IQ.jpg" srcset="/assets/thumbs/EMmH7ECJ-IQ-320.webp 320w, /assets/thumbs/EMmH7ECJ-IQ-640.webp 640w, /assets/thumbs/EMmH7ECJ-IQ-960.webp 960w, /assets/thumbs/EMmH7ECJ-IQ-1280.webp 1280w" sizes="(max-width: 640px) 220vw, (max-width: 1020px) 110vw, 800px" alt="They Raised $500K from YC at 18 — The Tesla Pod episode 02" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://img.youtube.com/vi/EMmH7ECJ-IQ/hqdefault.jpg'" />
+        </div>
+        <span class="in-card-ep" aria-hidden="true">02</span>
+        <div class="in-card-body">
+          <span class="in-card-kicker">Manicule</span>
+          <h3>They Raised $500K from YC at 18</h3>
+          <span class="in-card-go">Read the insights <i aria-hidden="true">→</i></span>
+        </div>
+      </a>
+        <a class="in-card in-card-sm" href="/insights/making-tech-media-entertaining-silicon-mania">
+        <div class="in-card-media">
+          <img loading="lazy" src="/assets/thumbs/9Ejk8wq14ww.jpg" srcset="/assets/thumbs/9Ejk8wq14ww-320.webp 320w, /assets/thumbs/9Ejk8wq14ww-640.webp 640w, /assets/thumbs/9Ejk8wq14ww-960.webp 960w, /assets/thumbs/9Ejk8wq14ww-1280.webp 1280w" sizes="(max-width: 640px) 220vw, (max-width: 1020px) 110vw, 800px" alt="Tech Has Ten Thousand Podcasts and Nothing Worth Watching — The Tesla Pod episode 11" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://img.youtube.com/vi/9Ejk8wq14ww/hqdefault.jpg'" />
+        </div>
+        <span class="in-card-ep" aria-hidden="true">11</span>
+        <div class="in-card-body">
+          <span class="in-card-kicker">Silicon Mania</span>
+          <h3>Tech Has Ten Thousand Podcasts and Nothing Worth Watching</h3>
+          <span class="in-card-go">Read the insights <i aria-hidden="true">→</i></span>
+        </div>
+      </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="nav-logo" href="/" aria-label="The Tesla Pod — home">
+          <span class="nav-word"><em>The</em> Tesla Pod</span>
+        </a>
+        <p>The Tesla podcast — conversations from the autonomous future.<br />Recorded on the move, somewhere in the Bay Area.</p>
+        <div class="social-mini footer-social" aria-label="The Tesla Pod on social">
+          <a class="sm-yt" href="https://www.youtube.com/@TeslaPod" target="_blank" rel="noopener" aria-label="The Tesla Pod on YouTube">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
+          </a>
+          <a class="sm-li" href="https://www.linkedin.com/company/teslapod" target="_blank" rel="noopener" aria-label="The Tesla Pod on LinkedIn">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a class="sm-x" href="https://x.com/theteslapod" target="_blank" rel="noopener" aria-label="The Tesla Pod on X">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.66l7.73-8.84L1.24 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Ride along</h4>
+        <a href="/episodes">Episodes</a>
+        <a href="/insights">Insights</a>
+        <a href="/#passengers">Passengers</a>
+        <a href="/#apply">Be a guest</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <a href="mailto:irosha@marketrix.ai?subject=Tesla%20Pod%20Sponsorship">Sponsorships</a>
+        <a href="mailto:irosha@marketrix.ai">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>On the road</h4>
+        <span class="footer-road">San Francisco → Bay Area</span>
+        <span class="footer-road">37.7749° N · 122.4194° W</span>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>© <span id="year"></span> The Tesla Pod. All rides supervised.</span>
+      <span class="footer-made">Made with <span class="footer-heart">❤️</span> by <a href="https://www.irosha.com" target="_blank" rel="noopener">Irosha de Silva</a> in San Francisco</span>
+      <span class="footer-tel">Not affiliated with Tesla, Inc. (Yet)</span>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var root = document.documentElement, saved = null, themingTimer = null;
+    var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try { saved = localStorage.getItem("tp-theme"); } catch (e) {}
+    if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
+    function syncThemeColor(t) {
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute("content", t === "dark" ? "#101012" : "#fbfaf8");
+    }
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (!reduced) {
+        root.classList.add("theming");
+        clearTimeout(themingTimer);
+        themingTimer = setTimeout(function () { root.classList.remove("theming"); }, 420);
+      }
+      root.setAttribute("data-theme", next);
+      syncThemeColor(next);
+      try { localStorage.setItem("tp-theme", next); } catch (e) {}
+    });
+    var burger = document.getElementById("navBurger"), menu = document.getElementById("mobileMenu");
+    burger.addEventListener("click", function () {
+      var open = menu.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+    // lazy images ease in once decoded — opt into the fade only now that JS is running
+    (function fadeImgs() {
+      document.documentElement.classList.add("img-fade");
+      document.querySelectorAll("img[loading='lazy']").forEach(function (img) {
+        if (img.complete && img.naturalWidth) { img.classList.add("loaded"); return; }
+        img.addEventListener("load", function () { img.classList.add("loaded"); }, { once: true });
+        img.addEventListener("error", function () { img.classList.add("loaded"); }, { once: true });
+      });
+    })();
+    // reading progress + nav presence on scroll
+    var bar = document.getElementById("inProgress"), nav = document.getElementById("nav");
+    function onScroll() {
+      var h = document.documentElement, y = h.scrollTop;
+      if (bar) bar.style.width = (y / (h.scrollHeight - h.clientHeight || 1)) * 100 + "%";
+      if (nav) nav.classList.toggle("scrolled", y > 8);
+    }
+    addEventListener("scroll", onScroll, { passive: true }); onScroll();
+    // article blocks rise in as they enter view
+    var blocks = document.querySelectorAll(".in-article > *");
+    if (blocks.length && !reduced && "IntersectionObserver" in window) {
+      var rio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.remove("in-vis-wait"); en.target.classList.add("in-vis"); rio.unobserve(en.target); } });
+      }, { rootMargin: "0px 0px -6% 0px", threshold: 0 });
+      blocks.forEach(function (b) { b.classList.add("in-vis-wait"); rio.observe(b); });
+    }
+    // copy link
+    var copyBtn = document.querySelector(".sh-copy");
+    if (copyBtn) copyBtn.addEventListener("click", function () {
+      var url = copyBtn.getAttribute("data-url"), label = copyBtn.querySelector("span");
+      function flash(text, cls) {
+        if (cls) copyBtn.classList.add(cls);
+        label.textContent = text;
+        setTimeout(function () { copyBtn.classList.remove("done"); label.textContent = "Copy link"; }, 1800);
+      }
+      function done() { flash("Link copied", "done"); }
+      function fail() { flash("Couldn’t copy"); }
+      function legacy() {
+        var t = document.createElement("textarea"), ok = false;
+        t.value = url; t.setAttribute("readonly", ""); t.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px";
+        document.body.appendChild(t); t.select(); t.setSelectionRange(0, url.length);
+        try { ok = document.execCommand("copy"); } catch (e) {}
+        t.remove();
+        ok ? done() : fail();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, legacy);
+      else legacy();
+    });
+    // scrollspy for the article table of contents
+    var tocLinks = document.querySelectorAll(".in-toc a[href^='#']");
+    if (tocLinks.length) {
+      var map = {}, current = null, spyQueued = false;
+      tocLinks.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
+      var heads = Array.prototype.filter.call(document.querySelectorAll(".in-article h2[id]"), function (h) { return map[h.id]; });
+      function spy() {
+        spyQueued = false;
+        var h = document.documentElement, navH = parseFloat(getComputedStyle(h).getPropertyValue("--nav-h")) || 64;
+        var line = navH + 40, active = null;
+        heads.forEach(function (el) { if (el.getBoundingClientRect().top <= line) active = el; });
+        // bottom of the page: the final (often short) section is the one being read
+        if (h.scrollTop + h.clientHeight >= h.scrollHeight - 4 && heads.length) active = heads[heads.length - 1];
+        var link = active ? map[active.id] : null;
+        if (link === current) return;
+        if (current) current.classList.remove("on");
+        current = link;
+        if (current) current.classList.add("on");
+      }
+      addEventListener("scroll", function () { if (!spyQueued) { spyQueued = true; requestAnimationFrame(spy); } }, { passive: true });
+      addEventListener("resize", spy);
+      spy();
+    }
+  })();
+  </script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
   "/insights": {
-    "hash": "2a7069ca10f19196",
-    "date": "2026-11-05"
+    "hash": "597d49276381c3b2",
+    "date": "2026-12-01"
   },
   "/insights/making-tech-media-entertaining-silicon-mania": {
     "hash": "14ef6111be962e3a",
@@ -36,20 +36,20 @@
     "date": "2026-10-23"
   },
   "/insights/5-trillion-small-business-succession-silver-surf": {
-    "hash": "5ad849c0ae93c238",
-    "date": "2026-11-05"
+    "hash": "93385650d0b181bb",
+    "date": "2026-12-01"
   },
   "/insights/raising-yc-at-18-manicule": {
-    "hash": "502e0fbe0aae13af",
-    "date": "2026-11-05"
+    "hash": "5951d2b89619ed43",
+    "date": "2026-12-01"
   },
   "/insights/self-driving-software-marketrix-yasith": {
-    "hash": "cc645d86e533c38f",
-    "date": "2026-11-05"
+    "hash": "b82afbbc475d8fa1",
+    "date": "2026-12-01"
   },
   "/episodes": {
-    "hash": "70086a2c66f0eb5c",
-    "date": "2026-11-05"
+    "hash": "84701b3d4507596a",
+    "date": "2026-12-01"
   },
   "/episodes/adil-mania-silicon-mania": {
     "hash": "2e9585fa5f953590",
@@ -84,35 +84,43 @@
     "date": "2026-10-23"
   },
   "/episodes/laila-gamaleldin-silver-surf": {
-    "hash": "1be2e09ecafdcc3d",
-    "date": "2026-11-05"
+    "hash": "ea0d605b904d9c6a",
+    "date": "2026-12-01"
   },
   "/episodes/shreyans-jain-naman-bansal-manicule": {
-    "hash": "9dd778fe942f3322",
-    "date": "2026-11-05"
+    "hash": "d176adc234edb3e8",
+    "date": "2026-12-01"
   },
   "/episodes/yasith-jayawardana-marketrix-ai": {
-    "hash": "f71f9fed810dc8f6",
-    "date": "2026-11-05"
+    "hash": "966648adbb589391",
+    "date": "2026-12-01"
   },
   "/": {
-    "hash": "a55453755565090f",
-    "date": "2026-11-05"
+    "hash": "0b9b8968e655be99",
+    "date": "2026-12-01"
   },
   "/insights/stock-warrants-suppliers-partners-wrnt": {
-    "hash": "165dbd6508077abd",
-    "date": "2026-11-05"
+    "hash": "8008c6894ca8fb21",
+    "date": "2026-12-01"
   },
   "/episodes/duane-good-wrnt": {
-    "hash": "937befb47fbee53b",
-    "date": "2026-11-05"
+    "hash": "679a1bbf82cc0484",
+    "date": "2026-12-01"
   },
   "/insights/ai-law-firm-operations-praxis": {
-    "hash": "40395dfd800ace2e",
-    "date": "2026-11-05"
+    "hash": "53e033d066811019",
+    "date": "2026-12-01"
   },
   "/episodes/diana-khramina-praxis": {
-    "hash": "1863a7d8259d2dac",
-    "date": "2026-11-05"
+    "hash": "d45df402079de8e3",
+    "date": "2026-12-01"
+  },
+  "/insights/post-training-physical-ai-models-hedra": {
+    "hash": "7ba571731d3242b1",
+    "date": "2026-12-01"
+  },
+  "/episodes/michael-lingelbach-hedra": {
+    "hash": "99f27114b99386e0",
+    "date": "2026-12-01"
   }
 }

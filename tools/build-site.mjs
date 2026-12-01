@@ -30,6 +30,51 @@ const episodeUrl = (ep) => `${SITE}/episodes/${ep.slug}`;
 
 const INSIGHTS = [
   {
+    slug: "post-training-physical-ai-models-hedra",
+    ep: 14, id: "kpnnJ33l6Ao", date: "2026-11-29", dateHuman: "Nov 29, 2026", duration: "50:29",
+    guest: "Michael Lingelbach", role: "Founder & CEO @ Hedra", company: "Hedra",
+    title: "Every Startup Deserves a <em>Frontier Lab</em>",
+    seoTitle: "Post-Training Physical AI Models, Explained | The Tesla Pod",
+    seoDesc: "Hedra CEO Michael Lingelbach on Model Factory: post-training models you own for robotics, manufacturing and biology, with researchers and agents doing the work.",
+    keywords: "post-training, physical AI, world models, Hedra, Model Factory, Michael Lingelbach, recursive self-improvement, AI research agents, mechanistic interpretability, robotics foundation models, evals, forward deployed researchers",
+    hook: "The internet doesn't know what a good part looks like on your factory line. Only your data does.",
+    sub: "Michael Lingelbach did his PhD in Fei-Fei Li and Jiajun Wu's lab at Stanford on simulation for robotics, with time at NVIDIA, then founded Hedra. Its new Model Factory pairs forward deployed researchers with AI agents to post-train, deploy and keep improving models that companies own. This ride is about why general models stall on real-world tasks, what recursive self-improvement looks like in practice, and why he wouldn't keep a humanoid robot at home.",
+    bigIdea: [
+      "Language models already know most of what's written on the internet, which is why they're good at essays and code out of the box. Physical tasks are different. Even internet video, full of physics, says nothing about your factory, your gripper or your definition of a good part. Michael's argument is that the specific intelligence lives in a company's own data and in the evals only that company can write, and the work is turning that into a model that performs as reliably on its task as frontier models do on coding.",
+      "That used to take a frontier lab's budget and headcount. Hedra's bet is that agents now make it a service: models can run most of the model-development loop, from data processing and distillation experiments to evals and kernel tuning, while a researcher sets the direction and watches the runs. Hedra calls Model Factory semi-autonomous research as a service, and customers pay for results that pass their evals, not for experiments."
+    ],
+    takeaways: [
+      "<b>Your data and evals are the edge.</b> General models now handle a wide range of physical tasks passably; what closes the gap is post-training on your own data, judged by your own definition of good.",
+      "<b>Researchers steer, agents grind.</b> Humans are still better at synthesising new ideas. Agents run experiments 24/7 in parallel, so one researcher can oversee many projects.",
+      "<b>CI/CD for models is coming.</b> Michael expects a loop where deployed models feed data back into training, and new versions ship only when they pass a large enough set of tests.",
+      "<b>Look inside, then fix surgically.</b> Interpretability tools let Hedra find defects such as duplicated objects or wrong gravity in world models and correct them with targeted post-training instead of more data.",
+      "<b>General models are eating specialised ones.</b> His hot take: open general-purpose models keep improving, which raises the floor for startups to post-train them for specific jobs."
+    ],
+    themes: [
+      { h: "Inside an engagement", p: "A customer gets a couple of forward deployed researchers and engineers plus agents that orchestrate the pipeline: pulling licensed data for distillation runs, testing method variations in parallel and building evals, often models judging other models. Hedra reports making an image edit about six times faster on AMD GPUs in under a week this way." },
+      { h: "How Hedra started, told for the first time", p: "Michael shares that Hedra began as a simulation company building a 3D generative simulator, and trained its first video model as a prior for that. The video work became a product, and the experience of making models efficient became the company." },
+      { h: "World models, simulation and cooking", p: "Why world models are, in effect, adapted video models trained on all the world's footage; why they are expensive to run as a robot's policy; and why cooking is much harder than laundry for robots, while being easy for a world model that has seen thousands of cooking videos." }
+    ],
+    about: "Hedra is a research and infrastructure company focused on inference and model training. Its Model Factory pairs forward deployed researchers with AI agents to post-train, deploy and keep improving models that teams own, for robotics, manufacturing, biology and defense. It also offers GPU sandboxes and runs Hedra Play, its creative app built on its own video models. Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures and has raised $44M, including a $32M Series A led by a16z. Michael Lingelbach is founder and CEO.",
+    whyNow: "General-purpose models trained on computer-use and 3D data are starting to generalise to physical tasks such as bimanual manipulation and drone planning, so startups no longer need hundreds of millions of dollars to train a specialised model from scratch. At the same time, agents can now run most stages of model development. Together that turns frontier-style post-training into something a startup can buy.",
+    numbers: [
+      { n: "$44M", l: "raised, including a $32M Series A led by a16z" },
+      { n: "15x", l: "revenue growth over 12 months (company figure)" },
+      { n: "~6x", l: "faster image edits on AMD GPUs, found in under a week (Hedra's case study)" }
+    ],
+    autonomyLens: "Michael's view from the passenger seat: Tesla's best bet was collecting visual data from every car and getting drivers to pay for the development. That's his thesis in miniature. Autonomy got good because one company owned an enormous stream of task-specific data and kept feeding it back into the model. Model Factory tries to give any company that loop for its own task: deploy a model, collect what it sees, retrain, and ship only what passes the company's own tests.",
+    counter: {
+      claim: "If general-purpose models keep getting better, there's no reason to post-train your own. Just wait for the next frontier release.",
+      response: "Michael agrees general models are eating specialised ones, but argues that raises the floor rather than ending the work. The internet still doesn't contain your factory's definition of a defect, your gripper or your latency limits, and many customers can't send their data to a frontier lab at all. The winning move, in his view, is to start from the best open base model and post-train it on what only you have, so you own the result and can run it where you need it."
+    },
+    faq: [
+      { q: "What is Hedra Model Factory?", a: "Model Factory is Hedra's service for post-training, deploying and continually improving models that companies own. Forward deployed researchers work alongside AI agents that run data processing, experiments and evals, aiming the model at criteria agreed with the customer." },
+      { q: "What does recursive self-improvement mean at Hedra?", a: "On the episode, Michael Lingelbach describes it as agents automating every stage of model development, including data orchestration, monitoring training runs and optimising kernels, while human researchers set goals and supply new ideas." },
+      { q: "Why do world models need to understand physics?", a: "World models are increasingly used as simulators and as sources of training data for robots. If they learn wrong physics from internet video, such as CGI or wire work, downstream systems learn it too. Hedra uses interpretability to find and correct those defects." },
+      { q: "Who invests in Hedra?", a: "Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures. It has raised $44M, including a $32M Series A led by a16z." }
+    ]
+  },
+  {
     slug: "ai-law-firm-operations-praxis",
     ep: 13, id: "KXQJtHMHoh4", date: "2026-10-31", dateHuman: "Oct 31, 2026", duration: "59:00",
     guest: "Diana Khramina", role: "Cofounder & CEO @ Praxis (YC F26)", company: "Praxis",
@@ -1174,6 +1219,16 @@ const TX_FIXES = [
 // fixes that are only safe for one episode (a common word elsewhere, a company name here)
 const TX_FIXES_BY_ID = {
   qZEn0M27lIs: [[/\bDwayne\b/g, "Duane"], [/\bMarvel\b/g, "Marvell"]],
+  kpnnJ33l6Ao: [
+    [/\b(?:Hedro|HRA|Hera)\b/g, "Hedra"], [/\bFailia\b/g, "Fei-Fei Li"], [/\b(?:Dr\. FA|Dr FA)\b/g, "Dr. Fei-Fei"],
+    [/\bFA's\b/g, "Fei-Fei's"], [/\b(?:FE|Fay) really\b/g, "Fei-Fei really"], [/\bJaj and Fay\b/g, "Jiajun and Fei-Fei"],
+    [/\bGajun Wu\b/g, "Jiajun Wu"], [/\bJajun\b/g, "Jiajun"], [/\bDemesis office's\b/g, "Demis Hassabis's"],
+    [/\bcrea 3\b/gi, "Krea 3"], [/\bEnthropic\b/g, "Anthropic"], [/\bNana Banana\b/g, "Nano Banana"], [/\bcodeex\b/gi, "Codex"],
+    [/\bphysic IQ\b/gi, "Physics-IQ"], [/\b(?:bmanual|by manual)\b/g, "bimanual"], [/\bI Gibson\b/g, "iGibson"],
+    [/\bcombinets\b/g, "convnets"], [/\bcombatant based\b/g, "convnet-based"], [/\bAndy's\b/g, "AMD's"], [/\bQuen\b/g, "Qwen"],
+    [/\bBLMs\b/g, "VLMs"], [/\brobotics VA\b/g, "robotics VLA"], [/\bVa era\b/g, "VLA era"], [/\bAvidia\b/g, "NVIDIA"],
+    [/\beals\b/g, "evals"], [/\bimageet\b/g, "ImageNet"], [/\bpost-rain\b/g, "post-train"], [/\bposter?ing\b/g, "post-training"]
+  ],
   KXQJtHMHoh4: [
     [/\b(?:Joas|Goas|Gorgeous|Georgia)\b/g, "Gorgias"], [/\bCleo\b/g, "Clio"], [/\bLora\b/g, "Legora"],
     [/\bMcKenzie\b/g, "McKinsey"], [/\bPractice Panter\b/g, "PracticePanther"], [/\bUCSS\b/g, "USCIS"],

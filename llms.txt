@@ -1,6 +1,6 @@
 # The Tesla Pod
 
-> The Tesla Pod is a video podcast recorded inside a self-driving Tesla (Full Self-Driving, supervised) in San Francisco. Host Irosha de Silva, cofounder and CEO of Marketrix AI, interviews startup founders while the car drives. 13 episodes so far, published on YouTube.
+> The Tesla Pod is a video podcast recorded inside a self-driving Tesla (Full Self-Driving, supervised) in San Francisco. Host Irosha de Silva, cofounder and CEO of Marketrix AI, interviews startup founders while the car drives. 14 episodes so far, published on YouTube.
 
 - Host: Irosha de Silva (https://www.irosha.com)
 - Format: unscripted founder conversations, recorded in the car on Tesla FSD through San Francisco
@@ -13,6 +13,7 @@
 
 ## Episodes
 
+- [EP 14: Every Startup Deserves a Frontier Lab](https://www.theteslapod.com/episodes/michael-lingelbach-hedra): Michael Lingelbach (Founder & CEO, Hedra). Nov 29, 2026, 50:29.
 - [EP 13: Why Wait for Your Lawyer When You Have Claude?](https://www.theteslapod.com/episodes/diana-khramina-praxis): Diana Khramina (Cofounder & CEO, Praxis (YC F26)). Oct 31, 2026, 59:00.
 - [EP 12: Why Your Supplier Should Own a Piece of Your Company](https://www.theteslapod.com/episodes/duane-good-wrnt): Duane Good (Cofounder & CEO, Wrnt). Oct 24, 2026, 52:17.
 - [EP 11: MrBeast Meets Silicon Valley: Making Tech Fun Again](https://www.theteslapod.com/episodes/adil-mania-silicon-mania): Adil Mania (Cofounder, Silicon Mania). Aug 24, 2026, 1:09:54.
@@ -29,6 +30,7 @@
 
 ## Insights
 
+- [Every Startup Deserves a Frontier Lab](https://www.theteslapod.com/insights/post-training-physical-ai-models-hedra): The internet doesn't know what a good part looks like on your factory line. Only your data does.
 - [Law Firms Don't Lose Clients on Legal Work](https://www.theteslapod.com/insights/ai-law-firm-operations-praxis): Clients can't judge the legal work. They can judge how long you take to reply.
 - [Why Your Supplier Should Own a Piece of Your Company](https://www.theteslapod.com/insights/stock-warrants-suppliers-partners-wrnt): Employees get stock options. The partners who help you grow usually get only cash.
 - [Tech Has Ten Thousand Podcasts and Nothing Worth Watching](https://www.theteslapod.com/insights/making-tech-media-entertaining-silicon-mania): Food has shows. Sports has shows. Tech has founders talking to founders in cars.

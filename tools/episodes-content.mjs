@@ -9,6 +9,33 @@
 // (YouTube Studio → Subtitles → ⋮ → Download) and the page picks it up on the next build.
 
 export const EPISODE_CONTENT = {
+  "kpnnJ33l6Ao": {
+    publishedAt: "2026-11-29T20:07:50-08:00", // YouTube publish time — VideoObject.uploadDate
+    seoTitle: "Michael Lingelbach on Hedra's Model Factory | The Tesla Pod",
+    seoDesc: "Hedra CEO Michael Lingelbach on giving every startup a frontier lab's post-training power, recursive self-improvement and world models. The Tesla Pod EP 14.",
+    summary: [
+      "How do you give every startup the post-training power of a frontier lab? On episode 14 of The Tesla Pod, host Irosha de Silva rides through San Francisco on Full Self-Driving with Michael Lingelbach, founder and CEO of Hedra, a research and infrastructure company focused on inference and model training.",
+      "Hedra just launched Model Factory: forward deployed researchers and AI agents work with teams to post-train, deploy and keep improving models they own, for robotics, manufacturing, biology and defense. Michael calls it semi-autonomous research as a service. Hedra is backed by Andreessen Horowitz, Index Ventures and Abstract Ventures, has raised $44M including a $32M Series A led by a16z, and says revenue grew 15x over the past 12 months.",
+      "Michael also shares something he says he has never talked about publicly: Hedra started as a simulation company, building a 3D generative simulator, and trained its first video model to make that possible. He came into AI through computational neuroscience, inspired by Demis Hassabis, and did his PhD in Fei-Fei Li and Jiajun Wu's lab at Stanford on simulation for robotics, with time at NVIDIA."
+    ],
+    topics: [
+      "Why the internet doesn't know what “good” looks like for your factory, and why that makes your data and evals your edge",
+      "What recursive self-improvement really means: agents automating every stage of model development",
+      "Agents that work 24/7 while researchers set the direction",
+      "“CI/CD for models” and who writes the evals",
+      "Peering inside world models to find defects like object duplication and wrong gravity",
+      "World models, simulation and why cooking is harder than laundry",
+      "The hot take: general-purpose models are eating specialised ones",
+      "Why he wouldn't keep a humanoid robot at home",
+      "His advice to researchers thinking about leaving a lab to build"
+    ],
+    audience: "For anyone building with robotics or physical AI, researchers weighing a move from a lab to a startup, and teams wondering whether to post-train their own models.",
+    guestLinks: {
+      "Michael Lingelbach": [
+        { label: "Hedra", url: "https://www.hedra.com" }
+      ]
+    }
+  },
   "KXQJtHMHoh4": {
     publishedAt: "2026-10-31T17:16:02-07:00", // YouTube publish time — VideoObject.uploadDate
     seoTitle: "Diana Khramina on AI That Runs Law Firms | The Tesla Pod",
